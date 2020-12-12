@@ -37,7 +37,7 @@ difficult. For better management of supply chain, an online system can be implem
 manage the supply chain for all the government hospitals for the Health Ministry/DGHS.
 
 
-**1.1 Purpose**
+### **1.1 Purpose**
 
 Purpose of Software Requireents Specification (SRS) is to describe the specification and description of our
 project” Supply chain management system for Health Sector Infrastructure”. This Software Requirements
@@ -50,7 +50,7 @@ apply for products and expenses through this system. On the other hand, Health M
 monitor the hospitals and their expenses to better manage the supply chain.
 
 
-**1.2 Intended Audience**
+### **1.2 Intended Audience**
 
 This Software Requirements Specification(SRS) is designed for :-
 
@@ -73,7 +73,7 @@ This Software Requirements Specification(SRS) is designed for :-
 • Purchase team
 
 
-**1.3 Intended Use**
+### **1.3 Intended Use**
 
 **• Developers:**
 
@@ -92,14 +92,13 @@ be looking for.
 Marketing department can use this SRS to get an idea about what they are going to promote and what
 are the features of this project and how this features will help the clients or users.
 
-**• Users(Health Ministry/DGHS/Hospital Administrators/Accounting team/ Management**
-**team/Quality control team/Purchase team):**
+**• Users(Health Ministry/DGHS/Hospital Administrators/Accounting team/ Management team/Quality control team/Purchase team):**
 
 Users can use this SRS to understand the features and to know which part is designed for them and how
 the features will help them.
 
 
-**1.4 Product Scope**
+### **1.4 Product Scope**
 
 This software will be a centralized system to manage supply chain for all government hospitals. It has three
 subsystems- Storage Management Subsystem, Staff Management Subsystem, Monetary management Subsystem.
@@ -126,7 +125,7 @@ centrally.
 3. It will also eliminate unnecessary cost and the scope of corruption can be eliminated.
 
 
-**1.5 Risk Definition**
+### **1.5 Risk Definition**
 
 1. The system should maintain secure database. Manipulation of data will fail to serve the purpose of the
 system.
@@ -155,7 +154,7 @@ and removing products from hospital’s inventory that are expired, used and dam
 Hospital staff management subsystem deals with registering new staff and unregistering resigned staff.
 
 
-**2.1 User Classes and Characteristics**
+### **2.1 User Classes and Characteristics**
 
 This web based application helps to manage government hospitals centrally . It has three subsystems managed
 by the following user classes:
@@ -191,7 +190,7 @@ Purchase team can entry the purchased product so that quality control team can p
 Quality control team can remove the products from the database that is not passed in the quality
 checking.
 
-**2.2 User Needs**
+### **2.2 User Needs**
 
 **• Understandable language:** The user may have problem understanding language [English/Bengali].
 For this, the users will be given the option to change the language so that they can use the web app
@@ -210,7 +209,7 @@ done only by the admin. After the registration is completed, he/she must log in.
 information can be found.
 
 
-**2.3 Operating Environment**
+### **2.3 Operating Environment**
 
 Operating environment of Supply Chain Management System for Health-Sector Infrastructure is as listed
 below:
@@ -224,7 +223,7 @@ below:
 • Software: IntelliJ IDEA
 
 
-**2.4 Constraints**
+### **2.4 Constraints**
 
 • The developed system must work in windows, macOS and Linux.
 
@@ -235,7 +234,7 @@ below:
 • User’s current training/education level must be given.
 
 
-**2.5 Assumptions**
+### **2.5 Assumptions**
 
 • The users can understand English/Bengali language.
 
@@ -257,7 +256,7 @@ below:
 ***
 
 
-**3.1 Functional Requirements**
+### **3.1 Functional Requirements**
 
 1. **As a user**
 
@@ -312,7 +311,7 @@ below:
 
 **I want to** request purchase
 
-**So that**, the shortage of medicines, medical devices or equipment or a new facility that needs to be constructed can be fulfilled.
+**So that,** the shortage of medicines, medical devices or equipment or a new facility that needs to be constructed can be fulfilled.
 
 • Confirmation:
 
@@ -330,11 +329,9 @@ below:
 
 3. **As a purchase team member**
 
-**I want to **add products details and payment details in the system that are purchased.
+**I want to** add products details and payment details in the system that are purchased.
 
-**So that,** products that are purchased can be updated in the system and the Health Ministry/DGHS
-
-and other involved teams are provided with transaction details.
+**So that,** products that are purchased can be updated in the system and the Health Ministry/DGHS and other involved teams are provided with transaction details.
 
 • Confirmation:
 
@@ -374,9 +371,9 @@ and other involved teams are provided with transaction details.
 
 5. **As a hospital administrator**
 
-I want to apply for funding and products
+**I want to** apply for funding and products
 
-So that, I can fulfill the need of my hospital.
+**So that,** I can fulfill the need of my hospital.
 
 • Confirmation:
 
@@ -426,9 +423,9 @@ So that, I can fulfill the need of my hospital.
 
 2. **As a quality control team member**
 
-I want to enlist the products
+**I want to** enlist the products
 
-So that, the damaged,expired or no longer necessary products can be identified.
+**So that,** the damaged,expired or no longer necessary products can be identified.
 
 • Confirmation:
 
@@ -447,7 +444,7 @@ So that, the damaged,expired or no longer necessary products can be identified.
 
 **I want to** remove products
 
-So that, the products that are used,expired or no longer required can be removed from the system.
+**So that,** the products that are used,expired or no longer required can be removed from the system.
 
 • Confirmation:
 
@@ -464,9 +461,9 @@ So that, the products that are used,expired or no longer required can be removed
 
 **3.1.3 Hospital Staff management subsystem perspective**
 
-1.** As a staff management team member**
+1. **As a staff management team member**
 
-**I want to **register new staff in the system
+**I want to** register new staff in the system
 
 **So that,** staff’s information can be recorded in the system so that role can be assigned.
 
@@ -488,9 +485,9 @@ So that, the products that are used,expired or no longer required can be removed
 
 2. **As a staff management team member**
 
-I want to deactivate resigned staff’s account from the system
+**I want to** deactivate resigned staff’s account from the system
 
-So that, all the unnecessary information is removed from the system.
+**So that**, all the unnecessary information is removed from the system.
 
 • Confirmation:
 
@@ -509,7 +506,7 @@ discharged,resigns from job,gets transferred to another hospital.
 • Internet connection lost, show error: Please check your internet connection.
 
 
-**3.2 Non Functional Requirements**
+### **3.2 Non Functional Requirements**
 
 **Performance Requirements:**
 
