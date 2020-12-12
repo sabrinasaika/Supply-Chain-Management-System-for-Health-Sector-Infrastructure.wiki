@@ -1,26 +1,33 @@
-**Software Requirements Specification**
-for
-**Supply chain management system for Health Sector Infrastructure**
+# **Software Requirements Specification**
+# **for**
+# **Supply chain management system for Health Sector Infrastructure**
 
 ***
 
 
-**Prepared by**
+### **Prepared by:**
+
 Sabrina Saika (17511036)
+
 Suporna Mahjebin Medha (17511092)
+
 Yasin Billah (17511099)
 
+
 _Bangladesh University of Professionals (BUP)_
+
 _ICT Project Management Lab(ICE-4202)_
+
 13 December,2020
 
-**Chapter 1**
+# **Chapter 1**
 
 ***
 
-**Introduction**
+## **Introduction**
 
 ***
+
 
 Supply chain management of health sector is a challenging task for the Health Ministry/DGHS as there is no
 central system to manage it. Due to pandemic “ Covid-19”, the management of supply chain has become more
@@ -112,11 +119,11 @@ system.
 4. Too many server request is not controllable for the server.
 5. Too much user at a same time can cause server traffic.
 
-**Chapter 2**
+# **Chapter 2**
 
 ***
 
-**Overall Description**
+## **Overall Description**
 
 ***
 
@@ -207,11 +214,11 @@ moderations depends on the RAM and ROM amount and data transmission speed.
 
 ***
 
-**Requirements**
+# **Requirements**
 
 ***
 
-**3.1 Functional Requirements**
+## **3.1 Functional Requirements**
 
 1. **As a user**
 **I want to** login to the system
