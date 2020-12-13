@@ -31,23 +31,12 @@ _ICT Project Management Lab(ICE-4202)_
 ***
 
 
-Supply chain management of health sector is a challenging task for the Health Ministry/DGHS as there is no
-central system to manage it. Due to pandemic “ Covid-19”, the management of supply chain has become more
-difficult. For better management of supply chain, an online system can be implemented which will centrally
-manage the supply chain for all the government hospitals for the Health Ministry/DGHS.
+Supply chain management of health sector is a challenging task for the Health Ministry/DGHS as there is no central system to manage it. Due to pandemic “ Covid-19”, the management of supply chain has become more difficult. For better management of supply chain, an online system can be implemented which will centrally manage the supply chain for all the government hospitals for the Health Ministry/DGHS.
 
 
 ### **1.1 Purpose**
 
-Purpose of Software Requireents Specification (SRS) is to describe the specification and description of our
-project” Supply chain management system for Health Sector Infrastructure”. This Software Requirements
-Specification illustrates, in clear terms, the system’s primary uses and required functionality so that the next
-developers can easily understand what we did and how to change anything if it is required.
-Our goal of this software is to create a centralized system to manage supply chain for all government hospitals.
-Supply chain management of health sector is very laborious task and managing all hospitals together is very
-difficult. Using this system hospitals will be able to easily manage products or services and expenses and can
-apply for products and expenses through this system. On the other hand, Health Ministry/DGHS can easily
-monitor the hospitals and their expenses to better manage the supply chain.
+Purpose of Software Requireents Specification (SRS) is to describe the specification and description of our project” Supply chain management system for Health Sector Infrastructure”. This Software Requirements Specification illustrates, in clear terms, the system’s primary uses and required functionality so that the next developers can easily understand what we did and how to change anything if it is required. Our goal of this software is to create a centralized system to manage supply chain for all government hospitals. Supply chain management of health sector is very laborious task and managing all hospitals together is very difficult. Using this system hospitals will be able to easily manage products or services and expenses and can apply for products and expenses through this system. On the other hand, Health Ministry/DGHS can easily monitor the hospitals and their expenses to better manage the supply chain.
 
 
 ### **1.2 Intended Audience**
@@ -77,31 +66,24 @@ This Software Requirements Specification(SRS) is designed for :-
 
 **• Developers:**
 
-Developers can use this SRS to easily understand what’s the project about, which part they should focus
-more on, which part to improve, and find if there is any scope to add new features or functions for any
-upgrade.
+Developers can use this SRS to easily understand what’s the project about, which part they should focus more on, which part to improve, and find if there is any scope to add new features or functions for any upgrade.
 
 **• Project Testers:**
 
-Testers can use this SRS to test the software as per requirements. This will make the testing more
-organised as from SRS, testers can easily get the idea where to look and what error or bug they should
-be looking for.
+Testers can use this SRS to test the software as per requirements. This will make the testing more organised as from SRS, testers can easily get the idea where to look and what error or bug they should be looking for.
 
 **• Marketing Department:**
 
-Marketing department can use this SRS to get an idea about what they are going to promote and what
-are the features of this project and how this features will help the clients or users.
+Marketing department can use this SRS to get an idea about what they are going to promote and what are the features of this project and how this features will help the clients or users.
 
 **• Users(Health Ministry/DGHS/Hospital Administrators/Accounting team/ Management team/Quality control team/Purchase team):**
 
-Users can use this SRS to understand the features and to know which part is designed for them and how
-the features will help them.
+Users can use this SRS to understand the features and to know which part is designed for them and how the features will help them.
 
 
 ### **1.4 Product Scope**
 
-This software will be a centralized system to manage supply chain for all government hospitals. It has three
-subsystems- Storage Management Subsystem, Staff Management Subsystem, Monetary management Subsystem.
+This software will be a centralized system to manage supply chain for all government hospitals. It has three subsystems- Storage Management Subsystem, Staff Management Subsystem, Monetary management Subsystem.
 
 Benefits of this web application:
 
@@ -119,16 +101,14 @@ The software will serve as a centralized system for all government hospitals to 
 
 Goals of this web application:
 
-1. Our goal is to ensure that, the supply chain management can be managed and monitored easily and
-centrally.
+1. Our goal is to ensure that, the supply chain management can be managed and monitored easily and centrally.
 2. Hospitals can get their desired expenses and products within time without trouble.
 3. It will also eliminate unnecessary cost and the scope of corruption can be eliminated.
 
 
 ### **1.5 Risk Definition**
 
-1. The system should maintain secure database. Manipulation of data will fail to serve the purpose of the
-system.
+1. The system should maintain secure database. Manipulation of data will fail to serve the purpose of the system.
 2. General people should not have access to the software. It will cause security issue.
 3. For unstable network connection, update of information will be disrupted.
 4. Too many server request is not controllable for the server.
@@ -143,43 +123,31 @@ system.
 
 ***
 
-This software aims to provide a centralized management of supply chain for government hospitals. It has three
-subsystems - Hospital Monetary management subsystem, Hospital storage management subsystem, Hospital
-staff management subsystem.
-Hospital Monetary management subsystem deals with allocating budget to hospitals, requesting purchase
-for hospitals from allocated budget, entering purchased product, monitoring overall expenses, applying for
-funding and products.
-Hospital storage management subsystem deals with entry products to hospital’s inventory, monitoring products
-and removing products from hospital’s inventory that are expired, used and damaged.
+This software aims to provide a centralized management of supply chain for government hospitals. It has three subsystems - Hospital Monetary management subsystem, Hospital storage management subsystem, Hospital staff management subsystem.
+Hospital Monetary management subsystem deals with allocating budget to hospitals, requesting purchase for hospitals from allocated budget, entering purchased product, monitoring overall expenses, applying for funding and products.
+Hospital storage management subsystem deals with entry products to hospital’s inventory, monitoring products and removing products from hospital’s inventory that are expired, used and damaged.
 Hospital staff management subsystem deals with registering new staff and unregistering resigned staff.
 
 
 ### **2.1 User Classes and Characteristics**
 
-This web based application helps to manage government hospitals centrally . It has three subsystems managed
-by the following user classes:
+This web based application helps to manage government hospitals centrally . It has three subsystems managed by the following user classes:
 
 **• Health Ministry/DGHS:**
 
-Health Ministry/DGHS can use this system to monitor all government hospital expenses and manage
-them centrally so that there can’t be any scope of corruption.
+Health Ministry/DGHS can use this system to monitor all government hospital expenses and manage them centrally so that there can’t be any scope of corruption.
 
 **• Hospital Administrators:**
 
-Hospital Administrators can use this system to monitor their hospital expenses and manage products or
-services.
+Hospital Administrators can use this system to monitor their hospital expenses and manage products or services.
 
 **• Accounting team:**
 
-Accounting team can use this system to monitor all government hospital expenses and can enter annual
-budget approved by the Health Ministry/DGHS.
+Accounting team can use this system to monitor all government hospital expenses and can enter annual budget approved by the Health Ministry/DGHS.
 
 **• Management team:**
 
-Management team can manage the three sub-systems- Storage Management Subsystem, Staff Management
-Subsystem, Monetary Management Subsystem. In storage management subsystem they can entry
-product and remove product. In staff management subsystem they can register staff and unregister staff.
-In monetary management subsystem they can request purchase.
+Management team can manage the three sub-systems- Storage Management Subsystem, Staff Management Subsystem, Monetary Management Subsystem. In storage management subsystem they can entry product and remove product. In staff management subsystem they can register staff and unregister staff. In monetary management subsystem they can request purchase.
 
 **• Purchase team:**
 
@@ -187,21 +155,15 @@ Purchase team can entry the purchased product so that quality control team can p
 
 **• Quality control team:**
 
-Quality control team can remove the products from the database that is not passed in the quality
-checking.
+Quality control team can remove the products from the database that is not passed in the quality checking.
 
 ### **2.2 User Needs**
 
-**• Understandable language:** The user may have problem understanding language [English/Bengali].
-For this, the users will be given the option to change the language so that they can use the web app
-easily.
+**• Understandable language:** The user may have problem understanding language [English/Bengali]. For this, the users will be given the option to change the language so that they can use the web app easily.
 
-**• Easily understandable software structures:** The web app will be arranged in such a way that the
-users find this app very user friendly.
+**• Easily understandable software structures:** The web app will be arranged in such a way that the users find this app very user friendly.
 
-**• Secure system :** To secure valuable database and users’ identity, at first they have to register [name,
-address, NID, email, contact number, picture, finger print, 2/3 secret questions]. This process will be
-done only by the admin. After the registration is completed, he/she must log in.
+**• Secure system :** To secure valuable database and users’ identity, at first they have to register [name, address, NID, email, contact number, picture, finger print, 2/3 secret questions]. This process will be done only by the admin. After the registration is completed, he/she must log in.
 
 **• Training:** Users need training before using this software as this software is made for specific users.
 
@@ -425,11 +387,11 @@ below:
 
 **I want to** enlist the products
 
-**So that,** the damaged,expired or no longer necessary products can be identified.
+**So that,** the damaged, expired or no longer necessary products can be identified.
 
 • Confirmation:
 
-– Quality control team can identify the products that are expired,banned or not necessary.
+– Quality control team can identify the products that are expired, banned or not necessary.
 
 **(a) Success**
 
@@ -444,7 +406,7 @@ below:
 
 **I want to** remove products
 
-**So that,** the products that are used,expired or no longer required can be removed from the system.
+**So that,** the products that are used, expired or no longer required can be removed from the system.
 
 • Confirmation:
 
@@ -491,9 +453,7 @@ below:
 
 • Confirmation:
 
-– Staff management team deletes staff’s information from the system after the hospital staff is
-
-discharged,resigns from job,gets transferred to another hospital.
+– Staff management team deletes staff’s information from the system after the hospital staff is discharged,resigns from job,gets transferred to another hospital.
 
 **(a) Success**
 
@@ -521,8 +481,7 @@ discharged,resigns from job,gets transferred to another hospital.
 
 **Error Handling:**
 
-• OS must handle expected or unexpected errors in ways that prevent loss in information and long down
-time periods.
+• OS must handle expected or unexpected errors in ways that prevent loss in information and long down time periods.
 
 **Safety Requirements:**
 
