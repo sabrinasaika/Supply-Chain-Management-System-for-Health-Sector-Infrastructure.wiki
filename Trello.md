@@ -1,1 +1,0 @@
-[Trello](https://trello.com/b/AML8Ab0a/suppy-chain-management-system-for-health-sector-infrastructure)
