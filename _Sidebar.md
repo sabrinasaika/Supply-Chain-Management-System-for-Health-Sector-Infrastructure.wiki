@@ -1,1 +1,2 @@
 [SRS](https://drive.google.com/file/d/1KGTICo-ytSGUGAafEQQEEvtfq21Hoh7f/view?usp=sharing)
+[Slack](https://github.com/sabrinasaika/Supply-Chain-Management-System-for-Health-Sector-Infrastructure/wiki/_Sidebar/_edit)
